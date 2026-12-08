@@ -34,7 +34,8 @@ Currently building with React on the frontend and Python/Django on the backend, 
 
 ## What I'm Working With
 
-**💻 Languages & Core Development:**  
+**Languages:**
+
 Python, JavaScript, TypeScript, SQL
 
 <p align="left">
@@ -42,24 +43,31 @@ Python, JavaScript, TypeScript, SQL
 </p>
 
 **🎨 Frontend Development:**  
-React, React Router, Tailwind CSS
+Astro , React, Tailwind CSS & Framer Motion
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,tailwind" height="40" />
+  <img src="https://skillicons.dev/icons?i=astro,react,tailwind,framermotion" height="40" />
 </p>
 
 **⚙️ Backend Development:**  
-Django, Django REST Framework, REST APIs
+Nextjs, Django, Nodejs, Expressjs,REST APIs
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=django" height="40" />
+  <img src="https://skillicons.dev/icons?i=nextjs,django,nodejs,expressjs" height="40" />
+</p>
+
+**🛢 Database:**  
+Mongodb, Mysql
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" height="40" />
 </p>
 
 **🛠️ Tools & DevOps:**  
-Git, GitHub, Docker, Linux
+GitHub, figma, Docker, Linux
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux" height="40" />
+  <img src="https://skillicons.dev/icons?i=github,figma,docker,linux" height="40" />
 </p>
 
 ---
